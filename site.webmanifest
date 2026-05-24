@@ -1,0 +1,13 @@
+{
+  "name": "Duarte Pimbalhadas",
+  "short_name": "Pimbalhadas",
+  "description": "Merch oficial Duarte Pimbalhadas.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f6dfad",
+  "theme_color": "#cf2f24",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

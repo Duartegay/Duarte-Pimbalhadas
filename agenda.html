@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>Agenda de Festas | Duarte Pimbalhadas</title>
+  <meta name="description" content="Agenda de Festas Duarte Pimbalhadas: calendario de arraiais, bailaricos e festas populares com mapa, chat e vibe pimba premium.">
+  <meta name="theme-color" content="#cf2f24">
+  <link rel="canonical" href="https://duartepimbalhadas.pt/agenda.html">
+  <meta property="og:title" content="Agenda de Festas | Duarte Pimbalhadas">
+  <meta property="og:description" content="A rede social oficial dos arraiais portugueses.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="duarte-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="agenda.css?v=1">
+</head>
+<body class="agenda-body">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="floating-memes" aria-hidden="true">
+    <span>ARRAIAL!</span>
+    <span>PIMBA!</span>
+    <span>QUEM VAI?</span>
+    <span>AFTER?</span>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Duarte Pimbalhadas">
+      <img class="brand-logo" src="duarte-logo-navbar.webp" alt="">
+      <span>Duarte Pimbalhadas</span>
+    </a>
+    <nav aria-label="Navegacao principal">
+      <a href="index.html">Inicio</a>
+      <a href="produtos.html">Produtos</a>
+      <a class="active" href="agenda.html">Agenda</a>
+      <a href="pimbalhadas.html">Lab</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="social.html">Social</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <a class="cart-pill" href="produtos.html">Cesto 0</a>
+  </header>
+
+  <main>
+    <section class="agenda-hero page-section">
+      <div class="agenda-sticker-cloud" aria-hidden="true">
+        <span style="--x:3%;--y:12%;--r:-8deg;">SANTOS POPULARES</span>
+        <span style="--x:72%;--y:7%;--r:9deg;">BAILE ATE TARDE</span>
+        <span style="--x:80%;--y:64%;--r:-6deg;">BIFANA POWER</span>
+        <span style="--x:6%;--y:76%;--r:7deg;">ROTA DO CAOS</span>
+      </div>
+
+      <div class="agenda-hero-copy">
+        <p class="eyebrow">Rede social oficial dos arraiais portugueses</p>
+        <h1>Agenda de Festas</h1>
+        <p>Calendario pimba premium para saber onde ha musica, bifanas, stories tremidos e aquele primo que aparece sempre sem avisar.</p>
+        <div class="agenda-hero-actions">
+          <a class="primary-btn agenda-jump" href="#calendario">Ver festas</a>
+          <span class="agenda-live-pill"><b data-total-interested>0</b> interessados em modo arraial</span>
+        </div>
+      </div>
+
+      <div class="agenda-poster-stack" aria-label="Cartazes de festas em destaque">
+        <article class="mini-poster poster-red">
+          <span>HOJE</span>
+          <strong>Baile do Bigode</strong>
+          <small>Coreto Municipal</small>
+        </article>
+        <article class="mini-poster poster-green">
+          <span>BRUTAL</span>
+          <strong>Sao Joao Remix</strong>
+          <small>Porto</small>
+        </article>
+        <article class="mini-poster poster-yellow">
+          <span>CAOS</span>
+          <strong>After da Sardinha</strong>
+          <small>Lisboa</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="agenda-section" id="calendario">
+      <div class="agenda-board">
+        <div class="agenda-panel agenda-calendar-panel">
+          <div class="agenda-panel-head">
+            <div>
+              <p class="eyebrow">Calendario do povo</p>
+              <h2 data-calendar-title>Maio 2026</h2>
+            </div>
+            <div class="calendar-controls" aria-label="Controlos do calendario">
+              <button type="button" class="icon-btn" data-prev-month aria-label="Mes anterior">&lsaquo;</button>
+              <button type="button" class="today-btn" data-today>Hoje</button>
+              <button type="button" class="icon-btn" data-next-month aria-label="Mes seguinte">&rsaquo;</button>
+            </div>
+          </div>
+          <div class="weekday-row" aria-hidden="true">
+            <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sab</span><span>Dom</span>
+          </div>
+          <div class="calendar-grid" data-calendar-grid></div>
+        </div>
+
+        <aside class="agenda-panel agenda-feed" aria-label="Festas em destaque">
+          <div class="agenda-panel-head stacked">
+            <p class="eyebrow">Agora no arraial</p>
+            <h2>Top da malta</h2>
+          </div>
+          <div class="mood-filter" data-mood-filter>
+            <button type="button" class="active" data-mood="all">Tudo</button>
+            <button type="button" data-mood="brutal">brutal</button>
+            <button type="button" data-mood="caos">caos</button>
+            <button type="button" data-mood="policia">policia</button>
+          </div>
+          <div class="party-list" data-party-list></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="agenda-social-strip" aria-label="Ambiente social das festas">
+      <div>Quem vai?</div>
+      <div>Mandem fotos</div>
+      <div>Onde e o after?</div>
+      <div>Ja comecou?</div>
+      <div>Esta cheio?</div>
+    </section>
+  </main>
+
+  <div class="event-modal" data-event-modal aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="event-card" role="dialog" aria-modal="true" aria-labelledby="event-title">
+      <button type="button" class="modal-close" data-close-modal aria-label="Fechar festa">x</button>
+      <div class="event-layout">
+        <div class="event-poster" data-event-poster>
+          <span data-event-mood>brutal</span>
+          <h2 id="event-title" data-event-title>Festa</h2>
+          <p data-event-location>Portugal</p>
+        </div>
+
+        <div class="event-detail">
+          <div class="event-meta">
+            <span data-event-date>24 maio</span>
+            <span data-event-time>21:30</span>
+            <span data-event-count>0 vao</span>
+          </div>
+          <p class="event-description" data-event-description></p>
+          <div class="event-actions">
+            <button type="button" data-going-button>Quem vai</button>
+            <a class="primary-btn maps-route" data-maps-link href="#" target="_blank" rel="noopener">Abrir no Maps</a>
+          </div>
+          <div class="photo-drop">
+            <label>
+              <span>Fotos do baile</span>
+              <input type="file" accept="image/*" multiple data-photo-input>
+            </label>
+            <div class="photo-preview" data-photo-preview>
+              <span>Selfie tremida</span>
+              <span>Palco em chamas</span>
+              <span>Bifana lendaria</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-box">
+          <iframe data-map-frame title="Mapa da festa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="party-chat">
+          <div class="chat-head">
+            <div>
+              <p class="eyebrow">Chat da festa</p>
+              <h3 data-chat-title>Live do arraial</h3>
+            </div>
+            <span class="chat-live">AO VIVO</span>
+          </div>
+          <div class="chat-messages" data-chat-messages aria-live="polite"></div>
+          <form class="chat-form" data-chat-form>
+            <input type="text" name="name" maxlength="18" placeholder="Nome" aria-label="Nome">
+            <input type="text" name="message" maxlength="120" placeholder="Escreve no arraial..." aria-label="Mensagem" required>
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <div class="footer-badge">DP</div>
+    <h2>Duarte Pimbalhadas</h2>
+    <p>Segue, compra, ri-te e finge que os tremocos eram reais.</p>
+    <div class="footer-links">
+      <a href="agenda.html">Agenda de Festas</a>
+      <a href="pimbalhadas.html">Pimbalhadas Lab</a>
+      <a href="social.html">Instagram</a>
+      <a href="pimbalhadas.html">Pimbalhadas Lab</a>
+      <a href="social.html">TikTok</a>
+      <a href="social.html">Facebook</a>
+      <a href="contactos.html">Apoio ao Cliente do Cafe</a>
+      <a href="contactos.html">Contactos</a>
+      <a href="pagamentos.html">Pagamento</a>
+      <a href="termos.html">Termos</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="devolucoes.html">Devolucoes</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=10"></script>
+  <script src="agenda.js?v=1"></script>
+</body>
+</html>

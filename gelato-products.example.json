@@ -1,0 +1,33 @@
+{
+  "T-shirt \"Ó Chefe\"": {
+    "S": {
+      "productUid": "apparel_product_gca_t-shirt_gsc_crewneck_gcu_unisex_gqa_classic_gsi_s_gco_white_gpr_4-4",
+      "files": [
+        {
+          "type": "default",
+          "url": "https://example.com/print-files/duarte-tshirt-front.png"
+        }
+      ]
+    },
+    "M": {
+      "productUid": "apparel_product_gca_t-shirt_gsc_crewneck_gcu_unisex_gqa_classic_gsi_m_gco_white_gpr_4-4",
+      "files": [
+        {
+          "type": "default",
+          "url": "https://example.com/print-files/duarte-tshirt-front.png"
+        }
+      ]
+    }
+  },
+  "Caneca Tio do Café": {
+    "Branca": {
+      "productUid": "coloca_aqui_o_product_uid_da_caneca_branca",
+      "files": [
+        {
+          "type": "default",
+          "url": "https://example.com/print-files/duarte-caneca.png"
+        }
+      ]
+    }
+  }
+}

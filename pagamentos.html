@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>Pagamento | Duarte Pimbalhadas</title>
+  <meta name="description" content="Finaliza a tua encomenda Duarte Pimbalhadas com pedido por MB WAY ou transferência manual.">
+  <meta name="theme-color" content="#cf2f24">
+  <link rel="canonical" href="https://duartepimbalhadas.pt/pagamentos.html">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Duarte Pimbalhadas">
+      <img class="brand-logo" src="duarte-logo-navbar.webp" alt="">
+      <span>Duarte Pimbalhadas</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="agenda.html">Agenda</a>
+      <a href="pimbalhadas.html">Lab</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="social.html">Social</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <a class="cart-pill" href="produtos.html">Cesto 0</a>
+  </header>
+
+  <main>
+    <section class="checkout-section page-section">
+      <div class="section-head">
+        <p class="eyebrow">Checkout oficial</p>
+        <h1>Pagamento</h1>
+        <p>Confirma a encomenda, escolhe MB WAY ou transferência e envia o pedido para confirmação manual.</p>
+      </div>
+
+      <div class="checkout-layout">
+        <form class="checkout-form">
+          <article class="checkout-panel">
+            <h2>Dados de entrega</h2>
+            <div class="checkout-fields">
+              <label>Nome completo <input type="text" name="nome" autocomplete="name" required></label>
+              <label>Email <input type="email" name="email" autocomplete="email" required></label>
+              <label>Telefone <input type="tel" name="telefone" autocomplete="tel" required></label>
+              <label>Morada <input type="text" name="morada" autocomplete="street-address" required></label>
+              <label>Código postal <input type="text" name="codigoPostal" autocomplete="postal-code" required></label>
+              <label>Localidade <input type="text" name="localidade" autocomplete="address-level2" required></label>
+              <label class="field-wide">Observações <textarea name="observacoes" rows="4" placeholder="Tamanhos extra, horários de entrega, dedicatória pimba..."></textarea></label>
+            </div>
+          </article>
+
+          <article class="checkout-panel">
+            <h2>Método de pagamento</h2>
+            <div class="payment-methods">
+              <label>
+                <input type="radio" name="pagamento" value="MB WAY" checked>
+                <span><strong>MB WAY manual</strong><small>O cliente envia para o número indicado e a encomenda avança após confirmação.</small></span>
+              </label>
+              <label>
+                <input type="radio" name="pagamento" value="Transferência bancária">
+                <span><strong>Transferência</strong><small>O cliente paga por IBAN e envia comprovativo por email.</small></span>
+              </label>
+            </div>
+            <div class="manual-payment-box">
+              <h3>Dados para pagamento</h3>
+              <p><strong>MB WAY:</strong> <span data-pay-mbway>coloca-o-teu-numero</span></p>
+              <p><strong>IBAN:</strong> <span data-pay-iban>coloca-o-teu-iban</span></p>
+              <p>Depois de confirmares o pagamento, fazes a encomenda na Gelato ou ativas a integração automática quando tiveres tudo pronto.</p>
+              <a class="admin-edit-link" href="admin.html">Alterar MB WAY / IBAN no Admin</a>
+            </div>
+          </article>
+
+          <button class="checkout-submit" type="submit">Enviar pedido manual</button>
+          <a class="checkout-email-fallback" href="mailto:apoio@duartepimbalhadas.pt">Enviar email direto</a>
+        </form>
+
+        <aside class="order-summary" aria-label="Resumo da encomenda">
+          <h2>Resumo</h2>
+          <div class="checkout-empty" hidden>
+            <strong>O cesto está vazio.</strong>
+            <a class="primary-btn" href="produtos.html">Escolher produtos</a>
+          </div>
+          <div class="checkout-items"></div>
+          <div class="summary-lines">
+            <div><span>Subtotal</span><strong data-summary-subtotal>0,00 €</strong></div>
+            <div><span>Envio</span><strong data-summary-shipping>Confirmar</strong></div>
+            <div class="summary-total"><span>Total</span><strong data-summary-total>0,00 €</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-badge">DP</div>
+    <h2>Duarte Pimbalhadas</h2>
+    <p>Segue, compra, ri-te e finge que os tremoços eram reais.</p>
+    <div class="footer-links">
+      <a href="social.html">Instagram</a>
+      <a href="pimbalhadas.html">Pimbalhadas Lab</a>
+      <a href="social.html">TikTok</a>
+      <a href="social.html">Facebook</a>
+      <a href="contactos.html">Apoio ao Cliente do Café</a>
+      <a href="contactos.html">Contactos</a>
+      <a href="termos.html">Termos</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="devolucoes.html">Devoluções</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=10"></script>
+</body>
+</html>

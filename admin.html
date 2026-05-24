@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>Admin | Duarte Pimbalhadas</title>
+  <meta name="description" content="Painel admin local Duarte Pimbalhadas.">
+  <meta name="theme-color" content="#247c48">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Duarte Pimbalhadas">
+      <img class="brand-logo" src="duarte-logo-navbar.webp" alt="">
+      <span>Duarte Pimbalhadas</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="agenda.html">Agenda</a>
+      <a href="pimbalhadas.html">Lab</a>
+      <a href="pagamentos.html">Pagamento</a>
+    </nav>
+    <a class="cart-pill" href="produtos.html">Cesto 0</a>
+  </header>
+
+  <main>
+    <section class="admin-section page-section">
+      <div class="admin-login">
+        <p class="eyebrow">Equipa</p>
+        <h1>Admin</h1>
+        <form class="admin-login-form">
+          <label>Utilizador <input type="text" name="user" autocomplete="username" required></label>
+          <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+          <button type="submit">Entrar</button>
+          <p class="admin-note">Login local de teste: admin / pimba2026. Em produção deve ser trocado por autenticação no servidor.</p>
+        </form>
+      </div>
+
+      <div class="admin-panel" hidden>
+        <div class="section-head">
+          <p class="eyebrow">Backoffice local</p>
+          <h1>Painel Admin</h1>
+          <p>Atualiza os dados que aparecem no checkout manual e consulta métricas guardadas neste navegador.</p>
+        </div>
+
+        <div class="admin-grid">
+          <form class="admin-settings admin-card">
+            <h2>Dados de pagamento</h2>
+            <p class="admin-note">Estes dados aparecem na página de pagamento e também vão no email do cliente.</p>
+            <label>Email da loja <input type="email" name="storeEmail" required></label>
+            <label>Número MB WAY <input type="text" name="mbway" placeholder="Ex: 912345678" required></label>
+            <label>IBAN <input type="text" name="iban" placeholder="Ex: PT50 0000 0000 0000 0000 0000 0" required></label>
+            <button type="submit">Guardar alterações</button>
+            <p class="admin-save-status" aria-live="polite"></p>
+          </form>
+
+          <article class="admin-card">
+            <h2>Resumo</h2>
+            <div class="admin-stats">
+              <div><span>Artigos no cesto local</span><strong data-admin-cart-count>0</strong></div>
+              <div><span>Total no cesto local</span><strong data-admin-cart-total>0,00 €</strong></div>
+              <div><span>Modo de pagamento</span><strong>Manual</strong></div>
+            </div>
+          </article>
+
+          <article class="admin-card">
+            <h2>Operação Gelato</h2>
+            <p>Quando receberes o pagamento, cria a encomenda na Gelato manualmente com os dados enviados por email. A integração API fica preparada para automatizar mais tarde.</p>
+            <a class="primary-btn" href="STRIPE_SETUP.md">Ver notas técnicas</a>
+          </article>
+        </div>
+
+        <button class="admin-logout" type="button">Sair do admin</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js?v=10"></script>
+</body>
+</html>

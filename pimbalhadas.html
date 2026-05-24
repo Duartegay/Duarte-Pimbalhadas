@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>Pimbalhadas Lab | Duarte Pimbalhadas</title>
+  <meta name="description" content="Pimbalhadas Lab: gerador de frases, roleta do arraial, quiz tuga, stickers, cartazes e modo festa Duarte Pimbalhadas.">
+  <meta name="theme-color" content="#cf2f24">
+  <link rel="canonical" href="https://duartepimbalhadas.pt/pimbalhadas.html">
+  <meta property="og:title" content="Pimbalhadas Lab | Duarte Pimbalhadas">
+  <meta property="og:description" content="O laboratório social, meme e pimba premium do Duarte Pimbalhadas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="duarte-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+  <link rel="stylesheet" href="pimbalhadas.css?v=1">
+</head>
+<body class="lab-body">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="floating-memes" aria-hidden="true">
+    <span>Ó CHEFE</span>
+    <span>LAB PIMBA</span>
+    <span>STICKER!</span>
+    <span>PARTILHA</span>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Duarte Pimbalhadas">
+      <img class="brand-logo" src="duarte-logo-navbar.webp" alt="">
+      <span>Duarte Pimbalhadas</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="agenda.html">Agenda</a>
+      <a class="active" href="pimbalhadas.html">Lab</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="social.html">Social</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <a class="cart-pill" href="produtos.html">Cesto 0</a>
+  </header>
+
+  <main>
+    <section class="lab-hero page-section">
+      <div class="lab-hero-copy">
+        <p class="eyebrow">Pimba premium interativo</p>
+        <h1>Pimbalhadas Lab</h1>
+        <p>O canto experimental do Duarte: frases, cartazes, roleta, stickers, quiz e outras cenas que parecem nascidas entre uma festa popular e uma página de memes.</p>
+        <div class="lab-hero-actions">
+          <a class="primary-btn" href="#gerador">Gerar frase</a>
+          <button type="button" class="lab-party-btn" data-party-mode>Modo Festa</button>
+        </div>
+      </div>
+      <div class="lab-hero-card" aria-hidden="true">
+        <span>TESTADO EM ARRAIAL</span>
+        <strong>Share<br>bait<br>tuga</strong>
+        <small>sem briefing corporate</small>
+      </div>
+    </section>
+
+    <section class="lab-grid" id="gerador">
+      <article class="lab-panel phrase-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Gerador oficial</p>
+          <h2>Frase Pimbalhada</h2>
+        </div>
+        <div class="phrase-output" data-phrase-output>"Hoje não vou, estou em modo tremoço."</div>
+        <div class="lab-actions">
+          <button type="button" data-generate-phrase>Outra barbaridade</button>
+          <button type="button" data-copy-phrase>Copiar</button>
+        </div>
+        <p class="lab-note" data-copy-status>Pronto para mandar para o grupo.</p>
+      </article>
+
+      <article class="lab-panel wheel-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Roleta do Arraial</p>
+          <h2>Gira e aceita</h2>
+        </div>
+        <div class="wheel-wrap">
+          <div class="wheel-pointer"></div>
+          <div class="pimba-wheel" data-wheel>
+            <span>5% OFF</span>
+            <span>FARTURA</span>
+            <span>AFTER</span>
+            <span>TIO APROVA</span>
+            <span>NADA</span>
+            <span>PIMBA</span>
+          </div>
+        </div>
+        <button type="button" data-spin-wheel>Girar roleta</button>
+        <strong class="wheel-result" data-wheel-result>À espera da sorte.</strong>
+      </article>
+
+      <article class="lab-panel poster-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Story maker</p>
+          <h2>Cartaz automático</h2>
+        </div>
+        <div class="poster-form">
+          <label>Festa <input type="text" data-poster-title value="Baile do Bigode"></label>
+          <label>Local <input type="text" data-poster-place value="Coreto Municipal"></label>
+          <label>Mood <select data-poster-mood><option>BRUTAL</option><option>CAOS</option><option>AFTER</option><option>PIMBA</option></select></label>
+        </div>
+        <canvas class="poster-canvas" width="900" height="1200" data-poster-canvas aria-label="Cartaz gerado"></canvas>
+        <div class="lab-actions">
+          <button type="button" data-render-poster>Atualizar cartaz</button>
+          <button type="button" data-download-poster>Download</button>
+        </div>
+      </article>
+
+      <article class="lab-panel stickers-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Pack digital</p>
+          <h2>Stickers</h2>
+        </div>
+        <div class="sticker-grid" data-sticker-grid></div>
+        <p class="lab-note">Clica num sticker para copiar o texto.</p>
+      </article>
+
+      <article class="lab-panel quiz-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Teste científico</p>
+          <h2>Que tuga és?</h2>
+        </div>
+        <div class="quiz-options" data-quiz-options>
+          <button type="button" data-quiz="cafe">Tio do Café</button>
+          <button type="button" data-quiz="arraial">Rei do Arraial</button>
+          <button type="button" data-quiz="after">After Profissional</button>
+        </div>
+        <div class="quiz-result" data-quiz-result>
+          Escolhe uma energia e recebe diagnóstico com recomendação de merch.
+        </div>
+      </article>
+
+      <article class="lab-panel drop-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Drop dramático</p>
+          <h2>Próxima fornada</h2>
+        </div>
+        <div class="drop-countdown" data-countdown>
+          <span>00</span><span>00</span><span>00</span>
+        </div>
+        <p class="lab-note" data-drop-line>A tua avó já está na fila.</p>
+        <a class="primary-btn" href="produtos.html">Ver produtos</a>
+      </article>
+    </section>
+
+    <section class="manifest-section">
+      <div>
+        <p class="eyebrow">Missão Pimbalhadas</p>
+        <h2>Contra o básico. A favor do exagero bem vestido.</h2>
+      </div>
+      <p>O Duarte Pimbalhadas existe para dar estatuto visual ao humor tuga: cartaz de festa, tasca, internet, bigode, verão e roupa que não pede licença para entrar na conversa.</p>
+    </section>
+
+    <section class="social-lab">
+      <div class="lab-panel hall-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Hall of Fame</p>
+          <h2>Bigode da semana</h2>
+        </div>
+        <ol class="fame-list">
+          <li><strong>Rita das Farturas</strong><span>comentou "rei" 42 vezes</span></li>
+          <li><strong>Nando After</strong><span>apareceu em 3 festas no mesmo dia</span></li>
+          <li><strong>Tia Lourdes</strong><span>comprou caneca e julgou toda a gente</span></li>
+        </ol>
+      </div>
+
+      <div class="lab-panel feed-panel">
+        <div class="lab-panel-head">
+          <p class="eyebrow">Feed social falso</p>
+          <h2>Explorar tuga</h2>
+        </div>
+        <div class="fake-feed">
+          <article><strong>@duartepimbalhadas</strong><p>Drop novo ou miragem de feira? A resposta está no cesto.</p><span>2.4k likes · 317 partilhas</span></article>
+          <article><strong>@arraialcore</strong><p>Alguém sabe se o after é oficial ou só emocional?</p><span>891 likes · 64 comentários</span></article>
+          <article><strong>@tremoco_studio</strong><p>Cartaz tão forte que a junta de freguesia pediu collab.</p><span>1.1k likes · 92 saves</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-badge">DP</div>
+    <h2>Duarte Pimbalhadas</h2>
+    <p>Segue, compra, ri-te e finge que os tremoços eram reais.</p>
+    <div class="footer-links">
+      <a href="pimbalhadas.html">Pimbalhadas Lab</a>
+      <a href="agenda.html">Agenda de Festas</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="social.html">Instagram</a>
+      <a href="contactos.html">Contactos</a>
+      <a href="pagamentos.html">Pagamento</a>
+      <a href="termos.html">Termos</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="devolucoes.html">Devoluções</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=10"></script>
+  <script src="pimbalhadas.js?v=1"></script>
+</body>
+</html>
